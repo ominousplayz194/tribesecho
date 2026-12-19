@@ -1,0 +1,11 @@
+// 26.4	-999999999-01-01T00:00:00	Tutorial Mod/Model Definitions
+447a5f3f3211343d327177695181a0c4ff638321 assets/tutorialmod/items/coal_flower.json
+e2d36b590ed7cffcd85f94c4a2faab22071878ba assets/tutorialmod/items/flight_feather.json
+268c6fd42e4ec8bbde695f3a7584add278ea3e59 assets/tutorialmod/items/girth_emerald.json
+eab31eaa54abf9bf59d6385b6ad22f6c6f177710 assets/tutorialmod/items/girth_totem.json
+675808c06a03932c0bd35e82965fe874b70c4392 assets/tutorialmod/items/sky_feather.json
+b93fe807d54fa331556ba85a841fe785df4270f3 assets/tutorialmod/models/item/coal_flower.json
+cf6aaa2caf44e195e0fb5a4aae2a59d9b597f517 assets/tutorialmod/models/item/flight_feather.json
+86ce5d79659468044df0499e3083726b9fbc0a47 assets/tutorialmod/models/item/girth_emerald.json
+9efb2f4f253fd6418aa3c929f444b54e8e02540e assets/tutorialmod/models/item/girth_totem.json
+d2508a4949b584c5fb077d1e9871468e9280da29 assets/tutorialmod/models/item/sky_feather.json

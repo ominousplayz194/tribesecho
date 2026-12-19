@@ -1,0 +1,7 @@
+// 26.4	-999999999-01-01T00:00:00	Tutorial Mod/Recipes
+365c31e73de8d7da73b2a99ec0e87f9e1244b43c data/tutorialmod/advancement/recipes/misc/coal_flower.json
+b24e3c9031b2426af399210f4c93bcebd427cb88 data/tutorialmod/advancement/recipes/misc/flight_feather.json
+db4a4cd831cdc49c6dc953c938bf5bb173a9dc2f data/tutorialmod/advancement/recipes/tools/girth_totem.json
+c9bc098eab8ec7b8a5d5a55654291ad1a0f70f5d data/tutorialmod/recipe/coal_flower.json
+95e4fa32f771c792baa58aa0a46c43a5be947ef0 data/tutorialmod/recipe/flight_feather.json
+6a1a53a7b68be4c567722314b5c4fc9229eabadd data/tutorialmod/recipe/girth_totem.json
