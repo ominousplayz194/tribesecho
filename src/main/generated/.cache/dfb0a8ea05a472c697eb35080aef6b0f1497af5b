@@ -1,7 +1,7 @@
 // 26.4	-999999999-01-01T00:00:00	Tutorial Mod/Recipes
-365c31e73de8d7da73b2a99ec0e87f9e1244b43c data/tutorialmod/advancement/recipes/misc/coal_flower.json
-b24e3c9031b2426af399210f4c93bcebd427cb88 data/tutorialmod/advancement/recipes/misc/flight_feather.json
-db4a4cd831cdc49c6dc953c938bf5bb173a9dc2f data/tutorialmod/advancement/recipes/tools/girth_totem.json
-c9bc098eab8ec7b8a5d5a55654291ad1a0f70f5d data/tutorialmod/recipe/coal_flower.json
-95e4fa32f771c792baa58aa0a46c43a5be947ef0 data/tutorialmod/recipe/flight_feather.json
-6a1a53a7b68be4c567722314b5c4fc9229eabadd data/tutorialmod/recipe/girth_totem.json
+6ef28e855ca7a33ce71cfb2b3ab568d9592f616e data/tribesecho/advancement/recipes/misc/coal_flower.json
+298b2c95322409b6a6cfd0275966ae17ffd6c77c data/tribesecho/advancement/recipes/misc/flight_feather.json
+7fe2d59e84f7bf07a7bc1ff74a01dc05ddecda98 data/tribesecho/advancement/recipes/tools/girth_totem.json
+5055e3be7d61ae2bce719f72a7c1d4012a4cdcd7 data/tribesecho/recipe/coal_flower.json
+cd8ded7d3f85c45f981c0efcc91c01b1baf56db6 data/tribesecho/recipe/flight_feather.json
+011fbd654e8676819456dbb788750bd96166eebc data/tribesecho/recipe/girth_totem.json

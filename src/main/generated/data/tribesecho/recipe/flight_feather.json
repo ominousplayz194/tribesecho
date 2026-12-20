@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "H": "minecraft:wind_charge",
+    "R": "tribesecho:sky_feather"
+  },
+  "pattern": [
+    "RRR",
+    "RHR",
+    "RRR"
+  ],
+  "result": {
+    "id": "tribesecho:flight_feather"
+  }
+}

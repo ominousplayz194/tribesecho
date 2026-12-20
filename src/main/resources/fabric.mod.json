@@ -1,29 +1,29 @@
 {
 	"schemaVersion": 1,
-	"id": "tutorialmod",
+	"id": "tribesecho",
 	"version": "${version}",
-	"name": "Tutorial Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Echoes of the Tribes",
+	"description": "Adds 3 mysterious and ancient items",
 	"authors": [
-		"Me!"
+		"OminousPlayz194"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/tutorialmod/icon.png",
+	"icon": "assets/tribesecho/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"net.ominous.tutorialmod.TutorialMod"
+			"net.ominous.tribesecho.tribesecho"
 		],
 		"fabric-datagen": [
-			"net.ominous.tutorialmod.TutorialModDataGenerator"
+			"net.ominous.tribesecho.tribesechoDataGenerator"
 		]
 	},
 	"mixins": [
-		"tutorialmod.mixins.json"
+		"tribesecho.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
