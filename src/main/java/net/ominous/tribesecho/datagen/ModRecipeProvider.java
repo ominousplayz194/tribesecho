@@ -50,6 +50,13 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                                 .define('G', Items.SOUL_SAND)
                                 .unlockedBy(getHasName(Items.WITHER_ROSE), has(Items.WITHER_ROSE))
                                 .save(output);
+                        shaped(RecipeCategory.MISC, ModItems.SkyFeather)
+                                .pattern("RRR")
+                                .pattern("RJR")
+                                .pattern("RRR")
+                                .define('R', Items.FEATHER)
+                                .define('J', Items.WIND_CHARGE)
+                                .unlockedBy(getHasName(Items.WIND_CHARGE), has(Items.WIND_CHARGE));
 
 
 
