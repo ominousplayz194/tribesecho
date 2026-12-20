@@ -1,7 +1,9 @@
-// 26.4	-999999999-01-01T00:00:00	Tutorial Mod/Recipes
+// 26.4	-999999999-01-01T00:00:00	Echoes of the Tribes/Recipes
 6ef28e855ca7a33ce71cfb2b3ab568d9592f616e data/tribesecho/advancement/recipes/misc/coal_flower.json
 298b2c95322409b6a6cfd0275966ae17ffd6c77c data/tribesecho/advancement/recipes/misc/flight_feather.json
+650768b430e63447e632afecb79d6f67aa4203b7 data/tribesecho/advancement/recipes/misc/sky_feather.json
 7fe2d59e84f7bf07a7bc1ff74a01dc05ddecda98 data/tribesecho/advancement/recipes/tools/girth_totem.json
 5055e3be7d61ae2bce719f72a7c1d4012a4cdcd7 data/tribesecho/recipe/coal_flower.json
-cd8ded7d3f85c45f981c0efcc91c01b1baf56db6 data/tribesecho/recipe/flight_feather.json
+b329fb0b2758ccf90a24e06eb71f749a4b1dbe9e data/tribesecho/recipe/flight_feather.json
 011fbd654e8676819456dbb788750bd96166eebc data/tribesecho/recipe/girth_totem.json
+2931d08ade0f83e14de72ebd3eb5752b2a6ab7ac data/tribesecho/recipe/sky_feather.json

@@ -1,7 +1,7 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "H": "minecraft:wind_charge",
+    "H": "minecraft:elytra",
     "R": "tribesecho:sky_feather"
   },
   "pattern": [

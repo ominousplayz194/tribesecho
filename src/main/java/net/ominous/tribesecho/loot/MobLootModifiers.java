@@ -21,16 +21,6 @@ import net.ominous.tribesecho.items.ModItems;
 public class MobLootModifiers {
     public static void modifylootTables(ResourceKey<LootTable> key, FabricLootTableBuilder builder,
                                         LootTableSource source, HolderLookup.Provider provider) {
-        if (key.identifier().equals(Identifier.withDefaultNamespace("entities/chicken"))) {
-            LootPool.Builder poolBuilder = LootPool.lootPool()
-                    .setRolls(ContextIntProviders.exactly(1))
-                    .when(LootItemRandomChanceCondition.randomChance(0.25F))
-                        .add(LootItem.lootTableItem(ModItems.SkyFeather))
-                            .apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2)).build());
-
-
-            builder.pool(poolBuilder.build());
-        }
 
         if (key.identifier().equals((Identifier.withDefaultNamespace("entities/evoker")))) {
             LootPool.Builder poolBuilder = LootPool.lootPool()

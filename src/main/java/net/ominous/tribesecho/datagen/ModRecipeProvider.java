@@ -39,7 +39,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                                 .pattern("RHR")
                                 .pattern("RRR")
                                 .define('R', ModItems.SkyFeather)
-                                .define('H', Items.WIND_CHARGE)
+                                .define('H', Items.ELYTRA)
                                 .unlockedBy(getHasName(ModItems.SkyFeather), has(ModItems.SkyFeather))
                                 .save(output);
                         shaped(RecipeCategory.MISC, ModItems.CoalFlower)
@@ -56,7 +56,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                                 .pattern("RRR")
                                 .define('R', Items.FEATHER)
                                 .define('J', Items.WIND_CHARGE)
-                                .unlockedBy(getHasName(Items.WIND_CHARGE), has(Items.WIND_CHARGE));
+                                .unlockedBy(getHasName(Items.WIND_CHARGE), has(Items.WIND_CHARGE))
+                                .save(output);
 
 
 

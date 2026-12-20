@@ -21,16 +21,12 @@ public class FlightFeather extends Item {
         if ((!level.isClientSide() && !player.isCreative() && !player.isSpectator()))
          if (!player.getAbilities().mayfly) {
              player.getAbilities().mayfly = true;
+             player.getItemInHand(hand).hurtAndBreak(1, player, hand);
              player.onUpdateAbilities();
          }
 
 
-            else {
-                player.getItemInHand(hand).hurtAndBreak(1, player, hand);
-             player.getAbilities().mayfly = false;
-             player.getAbilities().flying = false;
-             player.onUpdateAbilities();
-         }
+
 
         return InteractionResult.SUCCESS;
     }
